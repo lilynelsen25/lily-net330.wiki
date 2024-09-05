@@ -36,8 +36,8 @@ Recreate the lab we did in class in Cisco Packet Tracer.
 
 **Deliverable 1:** Submit a screenshot of a successful ping from the laptop to the server.
 
-![image](https://github.com/user-attachments/assets/6d5dc42c-186f-4500-aa25-e3b7df3acc22)
+![image](https://github.com/user-attachments/assets/a6c1871e-b3dd-4839-8972-ce5a8f0f95b6)
 
 **Deliverable 2:** Submit a screenshot of details of a HTTP packet.
 
-![image](https://github.com/user-attachments/assets/30aaf548-ccb3-4fbd-800e-88c93c58c0e5)
+![image](https://github.com/user-attachments/assets/69f1caa1-63fe-4297-87bc-e140dde4379d)
