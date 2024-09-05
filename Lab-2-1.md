@@ -5,6 +5,7 @@
 **Assigned Network:** 10.4.0.0/16
 
 1. Design Addressing
+
 | VLAN | VLAN_NAME | Hosts Needed | Network | Netmask | Router Address |
 | -- | -- | -- | -- | -- | -- |
 | 200 | StuWireless | 900 | 10.4.0.0 | 255.255.252.0 | 10.4.0.1 |
