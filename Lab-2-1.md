@@ -1,6 +1,6 @@
 # Lab 2-1: Subnet Design 
 
-## Introduction
+## Introduction:
 
 **Assigned Network:** 10.4.0.0/16
 
@@ -15,3 +15,23 @@
 | 100 | FacStaff | 200 | 10.4.11.0 | 255.255.255.0 | 10.4.11.1 |
 | 130 | StuLab1 | 35 | 10.4.12.0 | 255.255.255.192 | 10.4.12.1 |
 | 140 | StuLab2 | 35 | 10.4.12.64 | 255.255.255.192 | 10.4.12.65 |
+
+## Lab:
+
+1. Edge Configuration
+
+Configure Edge Switches
+
+* Add VLANs to the VLAN database.
+  * 100 & 110 to all
+  * 130 (Lab 1) to East-02 switch ONLY
+  * 140 (Lab 2) to West-02 switch ONLY
+* All edge switches assigned VLAN 100 (FacStaff) on ports 4-12 
+* All edge switches assigned VLAN 110 (Student) on ports 13-20
+* East-Edge-02 assigned VLAN 130 (Lab1) on ports 21-24
+* West-Edge-02 assigned VLAN 140 (Lab2) on ports 21-24
+
+Useful Commands
+
+`(config)interface range FastEthernet 0/x-y (let's you configure multiple ports at one time)
+(config-if-range)switchport access vlan x (defines the vlan for all ports in the range)`
