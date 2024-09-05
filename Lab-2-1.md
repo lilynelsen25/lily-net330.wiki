@@ -35,4 +35,28 @@ Useful Commands
 
 `(config)interface range FastEthernet 0/x-y (let's you configure multiple ports at one time)`
 
-`(config-if-range)switchport access vlan x (defines the vlan for all ports in the range)`
+`(config-if-range)switchport access VLAN x (defines the VLAN for all ports in the range)`
+
+Configure End User Devices
+
+* Assign FacStaff PC's IP's from VLAN 100 (make sure netmask and gateway are correct)
+* Assign Student PC's IP's from VLAN 110
+* Assign Lab PC's appropriate IP's
+
+**Verification**
+
+* Ping devices on the same VLAN and the same switch.
+* Not able to ping different VLANs or different switch
+
+2. Configure Trunking
+
+* Configure Trunk Ports for Core switches
+  * Add VLANs 100, 110, 130, and 140 to the VLAN database on Core Switches
+  * Configure FastEthernet 0/1 and 0/2 as trunk ports for the appropriate VLANs
+* Configure Trunk Ports for Edge Switches
+  * Configure FastEthernet 0/1 as trunk port for the appropriate VLANs
+* Connect Edge Switches to Core Switches
+  * Create Cross-over cable connection between edge switch and core switch trunk ports
+
+**Verification**
+
