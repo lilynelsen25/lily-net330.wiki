@@ -33,6 +33,10 @@ Configure Edge Switches
 
 Useful Commands
 
+` enable `
+
+` config t `
+
 `(config)interface range FastEthernet 0/x-y (let's you configure multiple ports at one time)`
 
 `(config-if-range)switchport access VLAN x (defines the VLAN for all ports in the range)`
@@ -55,8 +59,25 @@ Configure End User Devices
   * Configure FastEthernet 0/1 and 0/2 as trunk ports for the appropriate VLANs
 * Configure Trunk Ports for Edge Switches
   * Configure FastEthernet 0/1 as trunk port for the appropriate VLANs
-* Connect Edge Switches to Core Switches
+
+3. Connect Edge Switches to Core Switches
   * Create Cross-over cable connection between edge switch and core switch trunk ports
 
 **Verification**
 
+You should now be able to ping between two systems on the same VLAN on different switches
+
+4. Enable Routing
+
+* The Core Switches are multi-layer and can route
+* We will use the EAST-Core Switch as the Router
+* Enable routing on the the East-Core Switch
+* Assign the router addresses from the table in step 1 to:
+  * VLANs 100,110,130, 140 to East-Core
+
+Useful Commands
+
+` (config)ip routing (turns on routing on multilayer switches) `
+
+` (config)interface vlan 100 (brings you into vlan interface config mode) `
+` (config-if)ip address 10.25.100.1 255.255.255.0 (set the ip address of 10.25.100.1 for vlan 100 on a routing switch) `
