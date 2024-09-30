@@ -17,4 +17,4 @@
 ## Troubleshooting
 
 * Make sure all interfaces are operating on no shutdown.
-* Don't forget to add trunk ports using the command 'switchport mode trunk`
+* Don't forget to add trunk ports using the command `switchport mode trunk`
