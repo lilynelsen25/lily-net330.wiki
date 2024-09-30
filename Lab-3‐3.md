@@ -27,8 +27,8 @@ Should look something like this...
 
 Make sure to set up the helper address with the commands as follows
 
-<configure vlan ***>
-<ip helper-address ***.***.***.***>
+<configure vlan 200>
+<ip helper-address 123.456.789.123>
 
 ## Troubleshooting
 Didn't run into any issues this time around.
